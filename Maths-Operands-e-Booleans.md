@@ -20,24 +20,24 @@
 | <| Less than operator (returns true if the term on the left is less than that on the right) |
 | <> | Different operator (returns true if the term on the left is different from the one on the right) |
 | = | Equal operator (returns true if the term on the left is equal to that on the right) |
-|>= | Greater / equal operator (returns true if the term on the left is greater / equal to that on the right) |
-| <= | Less / equal operator (returns true if the term on the left is less / equal to the one on the right) |
+|> = | Greater / equal operator (returns true if the term on the left is greater / equal to that on the right) |
+| < = | Less / equal operator (returns true if the term on the left is less / equal to the one on the right) |
 
    And assignment operators can be:
 | Operator | Definition |
 | -----  | ----------------------------------------------------------------------------------------- |
 | = | Equal, solve the mathematical expression and assign the value to the variable |
-| += | More Equal, solve the mathematical expression and add the variable to the value |
-| -= | Less Equal, solves the mathematical expression and subtracts the variable from the value |
-| *= | Mult. Likewise, solve the mathematical expression and multiply the variable by the value |
-| /= | Div Equal, solves the mathematical expression and divides the variable with the value |
-| \= | Div Equal, solves the mathematical expression and divides the variable with the value |
-| \|= | Equal OR, solve the mathematical expression and perform the Or operation with the value the variable |
-| &= | AND equal, solves the mathematical expression and performs the and operation with the value the variable |
-| ^= | XOR Equals, solves the mathematical expression and performs the xor operation with the value the variable |
-| ~= | NOT Equals, solves the mathematical expression, inverts the value and saves it in the variable.
-| <<= | LShift Equal, solves the mathematical expression and shifts the value of the variable to the left |
-| >>= | RShift Equal, solves the mathematical expression and shifts the value of the variable to the right |
+| + = | More Equal, solve the mathematical expression and add the variable to the value |
+| - = | Less Equal, solves the mathematical expression and subtracts the variable from the value |
+| * = | Mult. Likewise, solve the mathematical expression and multiply the variable by the value |
+| / = | Div Equal, solves the mathematical expression and divides the variable with the value |
+| \ = | Div Equal, solves the mathematical expression and divides the variable with the value |
+| \ | = | Equal OR, solve the mathematical expression and perform the Or operation with the value the variable |
+| & = | AND equal, solves the mathematical expression and performs the and operation with the value the variable |
+| ^ = | XOR Equals, solves the mathematical expression and performs the xor operation with the value the variable |
+| ~ = | NOT Equals, solves the mathematical expression, inverts the value and saves it in the variable.
+| << = | LShift Equal, solves the mathematical expression and shifts the value of the variable to the left |
+| >> = | RShift Equal, solves the mathematical expression and shifts the value of the variable to the right |
 
  Exemplo de uso:
 ```VB
