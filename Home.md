@@ -1,6 +1,6 @@
 # Welcome to the Alcatech_NextBasicMC68000 Wiki!
 
-  This is a Basic compiler developed for Motorola MC68000 processors, the focus is develop for the Sega Mega Drive / Genesis, although other platforms are supported as well.
+  This is a Basic compiler developed for Motorola MC68000 processors by AlcaTech Studios - Brazil, the focus is develop for the Sega Mega Drive / Genesis, although other platforms are supported as well.
 
 # Where to start
 
