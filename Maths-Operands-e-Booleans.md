@@ -1,4 +1,4 @@
- The assignment of values ​​is done by specifying a variable, an assignment operator and a mathematical expression.
+The assignment of values ​​is done by specifying a variable, an assignment operator and a mathematical expression.
 
   Within the mathematical expressions we have the following mathematical / Boolean operators:
 | Operator | Definition |
@@ -16,12 +16,12 @@
 | or | Bitwise or operator |
 | xor | Bitwise xor operator (or exclusive) |
 | not | 'Not' operator returns a true value if the tested value is false |
-|> | Greather than operator (returns true if the term on the left is greater than that on the right) |
-| <| Less than operator (returns true if the term on the left is less than that on the right) |
+|> | Larger operator (returns true if the term on the left is greater than that on the right) |
+| <| Minor operator (returns true if the term on the left is less than that on the right) |
 | <> | Different operator (returns true if the term on the left is different from the one on the right) |
 | = | Equal operator (returns true if the term on the left is equal to that on the right) |
-|>= | Greater / equal operator (returns true if the term on the left is greater / equal to that on the right) |
-| <= | Less / equal operator (returns true if the term on the left is less / equal to the one on the right) |
+|> = | Greater / equal operator (returns true if the term on the left is greater / equal to that on the right) |
+| <= | Minor / equal operator (returns true if the term on the left is less / equal to the one on the right) |
 
    And assignment operators can be:
 | Operator | Definition |
