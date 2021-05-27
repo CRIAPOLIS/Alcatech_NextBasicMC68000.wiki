@@ -1,6 +1,7 @@
 The assignment of values ​​is done by specifying a variable, an assignment operator and a mathematical expression.
 
   Within the mathematical expressions we have the following mathematical / Boolean operators:
+
 | Operator | Definition |
 | ----- | -------------------------------------------------- --------------------------------------- |
 | + | Sum |
